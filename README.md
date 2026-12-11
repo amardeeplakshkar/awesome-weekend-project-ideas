@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-20-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-21-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -25,6 +25,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Simple calculator](https://ones.com/blog/15-web-project-ideas-for-beginners-to-build-in-2026/) | Buttons, maths and display |
 | [Colour palette generator](https://coolors.co/) | Generate and copy colour palettes |
 | [Memory card game](https://www.freecodecamp.org/news/vanilla-javascript-tutorial-build-a-memory-game-in-30-minutes-e542c4447eae?gi=490554dcda76) | Flip cards, match pairs |
+| [Typing speed test](https://dev.to/arhan_khan/build-a-typing-speed-test-app-with-javascript-17ee) | Timers, keyboard events and WPM calculation |
 
 ## In a Weekend
 | Project | What you learn |
