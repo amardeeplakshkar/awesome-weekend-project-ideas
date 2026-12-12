@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-21-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -41,6 +41,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Recipe finder app](https://www.vibecodesource.com/blog/vibe-coding-project-ideas/) | Search recipes by ingredient |
 | [Expense splitter](https://tutorials.dodatech.com/project-ideas/cross-platform-app-project-ideas/) | Split bills among friends |
 | [Workout tracker](https://tutorials.dodatech.com/project-ideas/cross-platform-app-project-ideas/) | Log workouts and progress charts |
+| [Resume builder app](https://dev.to/arhan_khan/build-a-resume-builder-app-with-javascript-from-form-to-printable-cv-455p) | Forms, live preview rendering and print-to-PDF export |
 
 ## Show It Off
 | Project | What you learn |
