@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-24-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -26,6 +26,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Colour palette generator](https://coolors.co/) | Generate and copy colour palettes |
 | [Memory card game](https://www.freecodecamp.org/news/vanilla-javascript-tutorial-build-a-memory-game-in-30-minutes-e542c4447eae?gi=490554dcda76) | Flip cards, match pairs |
 | [Typing speed test](https://dev.to/arhan_khan/build-a-typing-speed-test-app-with-javascript-17ee) | Timers, keyboard events and WPM calculation |
+| [Loan calculator app](https://dev.to/arhan_khan/build-a-loan-calculator-app-with-javascript-igm) | EMI formula, form inputs and currency formatting |
 
 ## In a Weekend
 | Project | What you learn |
@@ -49,6 +50,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Personal portfolio](https://www.vibecodesource.com/blog/vibe-coding-project-ideas/) | The project that gets you hired |
 | [Blog from markdown](https://www.freecodecamp.org/learn/front-end-libraries/front-end-libraries-projects/build-a-markdown-previewer) | Files, parsing and deploying |
 | [Chrome extension - new-tab quotes](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension) | Quotes on every new tab |
+| [Retro game sales dashboard](https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/) | CSS-drawn TV dashboard with charts and data channels |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the idea must be finishable in a weekend by a beginner, with a link to a tutorial or starter. One entry per idea.
