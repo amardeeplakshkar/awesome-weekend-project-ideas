@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-24-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-26-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -27,6 +27,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Memory card game](https://www.freecodecamp.org/news/vanilla-javascript-tutorial-build-a-memory-game-in-30-minutes-e542c4447eae?gi=490554dcda76) | Flip cards, match pairs |
 | [Typing speed test](https://dev.to/arhan_khan/build-a-typing-speed-test-app-with-javascript-17ee) | Timers, keyboard events and WPM calculation |
 | [Loan calculator app](https://dev.to/arhan_khan/build-a-loan-calculator-app-with-javascript-igm) | EMI formula, form inputs and currency formatting |
+| [Password generator](https://www.codefree.cc/blog/password-generator-javascript) | Secure random generation with the Web Crypto API, sliders, checkboxes and clipboard copy |
 
 ## In a Weekend
 | Project | What you learn |
@@ -43,6 +44,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Expense splitter](https://tutorials.dodatech.com/project-ideas/cross-platform-app-project-ideas/) | Split bills among friends |
 | [Workout tracker](https://tutorials.dodatech.com/project-ideas/cross-platform-app-project-ideas/) | Log workouts and progress charts |
 | [Resume builder app](https://dev.to/arhan_khan/build-a-resume-builder-app-with-javascript-from-form-to-printable-cv-455p) | Forms, live preview rendering and print-to-PDF export |
+| [Music player app](http://dev.to/arhan_khan/build-a-music-player-app-with-javascript-45jg) | HTML audio element, playlist controls, progress bar and handling time |
 
 ## Show It Off
 | Project | What you learn |
