@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-26-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-28-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -28,6 +28,8 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Typing speed test](https://dev.to/arhan_khan/build-a-typing-speed-test-app-with-javascript-17ee) | Timers, keyboard events and WPM calculation |
 | [Loan calculator app](https://dev.to/arhan_khan/build-a-loan-calculator-app-with-javascript-igm) | EMI formula, form inputs and currency formatting |
 | [Password generator](https://www.codefree.cc/blog/password-generator-javascript) | Secure random generation with the Web Crypto API, sliders, checkboxes and clipboard copy |
+| [Number guessing game](https://devstudyhub.com/python-projects-for-beginners/) | Input, random numbers, loops and conditionals in about an hour |
+| [QR code generator](https://www.makuistudio.com/projects/build-qr-generator.html) | Using a CDN library, tab UI and canvas download as PNG |
 
 ## In a Weekend
 | Project | What you learn |
