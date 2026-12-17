@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-28-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-30-orange.svg)]()
 
 > Project ideas you can actually finish this weekend. Curated, simple, and free to use - one line per entry. Each idea links to a tutorial or starter to get you going.
 
@@ -30,6 +30,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Password generator](https://www.codefree.cc/blog/password-generator-javascript) | Secure random generation with the Web Crypto API, sliders, checkboxes and clipboard copy |
 | [Number guessing game](https://devstudyhub.com/python-projects-for-beginners/) | Input, random numbers, loops and conditionals in about an hour |
 | [QR code generator](https://www.makuistudio.com/projects/build-qr-generator.html) | Using a CDN library, tab UI and canvas download as PNG |
+| [Hangman game](https://www.codebegun.com/problems/hangman-game-python) | Loops, sets, input checks and win or lose logic |
 
 ## In a Weekend
 | Project | What you learn |
@@ -47,6 +48,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Workout tracker](https://tutorials.dodatech.com/project-ideas/cross-platform-app-project-ideas/) | Log workouts and progress charts |
 | [Resume builder app](https://dev.to/arhan_khan/build-a-resume-builder-app-with-javascript-from-form-to-printable-cv-455p) | Forms, live preview rendering and print-to-PDF export |
 | [Music player app](http://dev.to/arhan_khan/build-a-music-player-app-with-javascript-45jg) | HTML audio element, playlist controls, progress bar and handling time |
+| [File organiser](https://happyprogrammingguide.com/programming-projects/python-file-organiser/) | Sort a messy folder into subfolders by file type, with a safe dry-run first |
 
 ## Show It Off
 | Project | What you learn |
@@ -54,10 +56,10 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Personal portfolio](https://www.vibecodesource.com/blog/vibe-coding-project-ideas/) | The project that gets you hired |
 | [Blog from markdown](https://www.freecodecamp.org/learn/front-end-libraries/front-end-libraries-projects/build-a-markdown-previewer) | Files, parsing and deploying |
 | [Chrome extension - new-tab quotes](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension) | Quotes on every new tab |
-| [Retro game sales dashboard](https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/) | CSS-drawn TV dashboard with charts and data channels |
+| [Retro game sales dashboard](https://claude.com/blog/vibe-coding-fortune-500-video-games) | CSS-drawn TV dashboard with charts and data channels |
 
 ## Contributing
-See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the idea must be finishable in a weekend by a beginner, with a link to a tutorial or starter. One entry per idea.
+See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the idea must be finishable in a weekend and link to a tutorial or starter. One entry per idea.
 
 ## License
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)- public domain. Use freely, no attribution required.
