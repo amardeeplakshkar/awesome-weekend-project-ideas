@@ -1,6 +1,6 @@
 # Awesome Weekend Project Ideas
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
 
 A curated list of 31 weekend project ideas for beginners - coding projects you can actually finish this weekend, each with a tutorial or starter to get you going. Every entry is verified before listing.
 
@@ -10,7 +10,7 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 
 ## Contents
 
-- [In 2 Hours](#in-2-hours) - 13 projects you can finish in 2 hours
+- [In 2 Hours](#in-2-hours) - 16 projects you can finish in 2 hours
 - [In a Weekend](#in-a-weekend) - 14 projects for a full weekend
 - [Show It Off](#show-it-off) - 4 portfolio projects to show off
 - [Related Lists](#related-lists)
@@ -33,6 +33,9 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [QR code generator](https://www.makuistudio.com/projects/build-qr-generator.html) | Using a CDN library, tab UI and canvas download as PNG |
 | [Hangman game](https://www.codebegun.com/problems/hangman-game-python) | Loops, sets, input checks and win or lose logic |
 | [Secret Santa generator](https://compscicentral.com/holiday-coding-projects/) | Lists, randomness and constraints |
+| [Mad Libs](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Strings, input and f-strings |
+| [Dice rolling simulator](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Random numbers, loops and totals |
+| [Word frequency counter](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Files, dictionaries and collections |
 
 ## In a Weekend
 | Project | What you learn |
