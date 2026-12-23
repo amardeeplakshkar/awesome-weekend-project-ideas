@@ -29,15 +29,15 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Typing speed test](https://dev.to/arhan_khan/build-a-typing-speed-test-app-with-javascript-17ee) | Timers, keyboard events and WPM calculation |
 | [Loan calculator app](https://dev.to/arhan_khan/build-a-loan-calculator-app-with-javascript-igm) | EMI formula, form inputs and currency formatting |
 | [Password generator](https://www.codefree.cc/blog/password-generator-javascript) | Secure random generation with the Web Crypto API, sliders, checkboxes and clipboard copy |
-| [Number guessing game](https://devstudyhub.com/python-projects-for-beginners/) | Input, random numbers, loops and conditionals in about an hour |
+| [Number guessing game](https://devstudyhub.com/python-projects-for-beginners) | Input, random numbers, loops and conditionals in about an hour |
 | [QR code generator](https://www.makuistudio.com/projects/build-qr-generator.html) | Using a CDN library, tab UI and canvas download as PNG |
 | [Hangman game](https://www.codebegun.com/problems/hangman-game-python) | Loops, sets, input checks and win or lose logic |
 | [Secret Santa generator](https://compscicentral.com/holiday-coding-projects/) | Lists, randomness and constraints |
 | [Mad Libs](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Strings, input and f-strings |
 | [Dice rolling simulator](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Random numbers, loops and totals |
-| [Rock-paper-scissors](https://devstudyhub.com/python-projects-for-beginners/) | Random numbers, conditionals and loops in about an hour |
+| [Rock-paper-scissors](https://devstudyhub.com/python-projects-for-beginners) | Random numbers, conditionals and loops in about an hour |
 | [Word frequency counter](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Files, dictionaries and collections | 
- [To-do list](https://www.masaischool.com/resources/projects/python-projects-for-beginners/) | Add, list and complete tasks in the terminal, saved to a file, with starter code included | 
+ [To-do list](https://www.masaischool.com/resources/projects/python-projects-for-beginners) | Add, list and complete tasks in the terminal, saved to a file, with starter code included | 
   [Tip calculator](https://github.com/Infinitode/Python-Projects) | Split a bill and work out the tip per person, with steps and code included |
 
 ## In a Weekend
