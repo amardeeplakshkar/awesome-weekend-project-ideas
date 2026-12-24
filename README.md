@@ -1,16 +1,16 @@
 # Awesome Weekend Project Ideas
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-41-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
 
-A curated list of 39 weekend project ideas for beginners - coding projects you can actually finish this weekend, each with a tutorial or starter to get you going. Every entry is verified before listing.
+A curated list of 41 weekend project ideas for beginners - coding projects you can actually finish this weekend, each with a tutorial or starter to get you going. Every entry is verified before listing.
 
 ## Why This List
 
-Beginners endlessly search for project ideas, and teachers share lists like this in courses and Discords. This list keeps it simple: 39 weekend project ideas, from 2-hour builds to full weekend projects to portfolio pieces worth showing off. Nothing to fact-check, nothing expires - the lowest-maintenance list here.
+Beginners endlessly search for project ideas, and teachers share lists like this in courses and Discords. This list keeps it simple: 41 weekend project ideas, from 2-hour builds to full weekend projects to portfolio pieces worth showing off. Nothing to fact-check, nothing expires - the lowest-maintenance list here.
 
 ## Contents
 
-- [In 2 Hours](#in-2-hours) - 19 projects you can finish in 2 hours
+- [In 2 Hours](#in-2-hours) - 21 projects you can finish in 2 hours
 - [In a Weekend](#in-a-weekend) - 16 projects for a full weekend
 - [Show It Off](#show-it-off) - 4 portfolio projects to show off
 - [Related Lists](#related-lists)
@@ -37,8 +37,10 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Dice rolling simulator](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Random numbers, loops and totals |
 | [Rock-paper-scissors](https://devstudyhub.com/python-projects-for-beginners) | Random numbers, conditionals and loops in about an hour |
 | [Word frequency counter](https://www.masaischool.com/blog/simple-python-projects-for-beginners-with-source-code-12-ideas/) | Files, dictionaries and collections | 
- [To-do list](https://www.masaischool.com/resources/projects/python-projects-for-beginners) | Add, list and complete tasks in the terminal, saved to a file, with starter code included | 
-  [Tip calculator](https://github.com/Infinitode/Python-Projects) | Split a bill and work out the tip per person, with steps and code included |
+| [To-do list](https://www.masaischool.com/resources/projects/python-projects-for-beginners) | Add, list and complete tasks in the terminal, saved to a file, with starter code included |
+| [Tip calculator](https://github.com/Infinitode/Python-Projects) | Split a bill and work out the tip per person, with steps and code included |
+| [Nim Game](https://github.com/Infinitode/Python-Projects) | Play the classic take-away game against an unbeatable computer opponent, with steps and code included |
+| [Address Book](https://github.com/Infinitode/Python-Projects) | Store and search contacts by name, with steps and code included |
 
 ## In a Weekend
 | Project | What you learn |
