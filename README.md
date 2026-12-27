@@ -74,16 +74,16 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 
 ## Related Lists
 
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 65 free developer tools
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 51 free AI tools
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 104 free online tools with no sign-up
-- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 40 browser extensions
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 38 free design resources
-- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 34 GitHub profile tools
-- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 43 open-source alternatives
-- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 33 free hosting services
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 47 AI coding agents
-- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 48 AI coding agent video tools
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 90 free developer tools
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 62 free AI tools
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 166 free online tools with no sign-up
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 55 browser extensions
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 44 free design resources
+- [Awesome GitHub Profile Tools](https://github.com/amardeeplakshkar/awesome-github-profile-tools) - 40 GitHub profile tools
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 53 open-source alternatives
+- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 38 free hosting services
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents
+- [Awesome Coding Agent Video Tools](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools) - 64 AI coding agent video tools
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the idea must be finishable in a weekend by a beginner, with a link to a tutorial or starter. One entry per idea.
