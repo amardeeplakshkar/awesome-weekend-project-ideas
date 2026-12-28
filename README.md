@@ -1,16 +1,16 @@
 # Awesome Weekend Project Ideas
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-44-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas)
 
-A curated list of 44 weekend project ideas for beginners - coding projects you can actually finish this weekend, each with a tutorial or starter to get you going. Every entry is verified before listing.
+A curated list of 46 weekend project ideas for beginners - coding projects you can actually finish this weekend, each with a tutorial or starter to get you going. Every entry is verified before listing.
 
 ## Why This List
 
-Beginners endlessly search for project ideas, and teachers share lists like this in courses and Discords. This list keeps it simple: 44 weekend project ideas, from 2-hour builds to full weekend projects to portfolio pieces worth showing off. Nothing to fact-check, nothing expires - the lowest-maintenance list here.
+Beginners endlessly search for project ideas, and teachers share lists like this in courses and Discords. This list keeps it simple: 46 weekend project ideas, from 2-hour builds to full weekend projects to portfolio pieces worth showing off. Nothing to fact-check, nothing expires - the lowest-maintenance list here.
 
 ## Contents
 
-- [In 2 Hours](#in-2-hours) - 24 projects you can finish in 2 hours
+- [In 2 Hours](#in-2-hours) - 26 projects you can finish in 2 hours
 - [In a Weekend](#in-a-weekend) - 16 projects for a full weekend
 - [Show It Off](#show-it-off) - 4 portfolio projects to show off
 - [Related Lists](#related-lists)
@@ -44,6 +44,8 @@ Beginners endlessly search for project ideas, and teachers share lists like this
 | [Address Book](https://github.com/Infinitode/Python-Projects) | Store and search contacts by name, with steps and code included |
 | [India time clock](https://www.codewithharry.com/blogpost/top-web-development-projects) | Live clock in India time with a pause button, using setInterval and the Intl date API |
 | [Workshop landing page](https://www.codewithharry.com/blogpost/top-web-development-projects) | Landing page with a session picker and seat form, with labels, required fields and validation |
+| [Text analyser](https://www.codewithharry.com/blogpost/top-web-development-projects) | Live word and line counts with starter code and a test case |
+| [One-note revision app](https://www.codewithharry.com/blogpost/top-web-development-projects) | Save one note in the browser with localStorage and reload it later |
 
 ## In a Weekend
 | Project | What you learn |
